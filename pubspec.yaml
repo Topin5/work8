@@ -1,0 +1,22 @@
+name: lesson6
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.10.4
+
+dependencies:
+  curved_navigation_bar: ^1.0.6
+  flutter:
+    sdk: flutter
+  google_nav_bar: ^5.0.7
+  mobile_scanner: ^7.1.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
